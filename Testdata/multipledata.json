@@ -1,0 +1,40 @@
+
+
+[
+    {
+        "ïd" : 1,
+        "url": "https://www.saucedemo.com/",
+        "username" : "standard_user",
+        "password" : "secret_sauce",
+        "assertation" : "https://www.saucedemo.com/inventory.html"
+
+    },
+
+    {
+        "ïd" : 2,
+        "url": "https://www.saucedemo.com/",
+        "username" : "error_user",
+        "password" : "secret_sauce",
+        "assertation" : "https://www.saucedemo.com/inventory.html"
+
+    },
+
+    {
+        "ïd" : 3,
+        "url": "https://www.saucedemo.com/",
+        "username" : "problem_user",
+        "password" : "secret_sauce",
+        "assertation" : "https://www.saucedemo.com/inventory.html"
+
+    },
+
+ {
+        "ïd" : 4,
+        "url": "https://www.saucedemo.com/",
+        "username" : "performance_glitch_user",
+        "password" : "secret_sauce",
+        "assertation" : "https://www.saucedemo.com/inventory.html"
+
+    }
+
+]
