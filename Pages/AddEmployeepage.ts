@@ -5,6 +5,7 @@ class AddEmployee{
     firstname: Locator;
     lastname: Locator;
     savebutton: Locator;
+    assertion : Locator;
   
 
     constructor(page:Page)
@@ -13,6 +14,7 @@ class AddEmployee{
         this.firstname =page.locator(".oxd-input.oxd-input--active.orangehrm-firstname")
         this.lastname =page.locator(".oxd-input.oxd-input--active.orangehrm-lastname")
         this.savebutton =page.locator ("//button[@type='submit']")
+        this.assertion =page.locator ("//h6[text() ='Add Employee']")
     }
     async addemployee(firstname:string , lastname:string)
     {
